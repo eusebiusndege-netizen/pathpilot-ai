@@ -1,0 +1,75 @@
+---
+description: PathPilot AI project development guidelines
+alwaysApply: true
+---
+
+# PathPilot AI Development Guidelines
+
+## Project Context
+
+PathPilot AI is an AI-powered career and learning companion for students and early-career developers.
+
+The platform will help users:
+- Discover suitable career paths
+- Identify skill gaps
+- Create personalised learning roadmaps
+- Find practical project ideas
+- Prepare for internships and entry-level opportunities
+
+## Technology
+
+The planned frontend stack is:
+
+- React
+- JavaScript / TypeScript
+- HTML5
+- CSS3
+- REST APIs
+- Git and GitHub
+
+The project may introduce additional technologies as requirements evolve.
+
+## Development Principles
+
+- Keep the interface simple and accessible.
+- Prefer reusable components over duplicated code.
+- Use semantic HTML.
+- Follow responsive design principles.
+- Keep user experience central to technical decisions.
+- Validate AI-generated code before accepting it.
+- Avoid unnecessary dependencies.
+- Keep commits small and meaningful.
+- Never commit API keys, passwords, tokens, or other secrets.
+
+## Code Quality
+
+- Use clear and descriptive names.
+- Keep functions and components focused.
+- Avoid unnecessary complexity.
+- Handle errors gracefully.
+- Write maintainable code rather than optimising prematurely.
+
+## AI-Assisted Development
+
+AI tools may be used to:
+- Generate implementation ideas
+- Explain unfamiliar code
+- Suggest improvements
+- Review code
+- Identify bugs
+- Improve documentation
+
+AI-generated output must always be reviewed and understood before being committed.
+
+## Git Conventions
+
+Use Conventional Commits.
+
+Examples:
+
+- feat: add career profile
+- fix: resolve skill matching issue
+- docs: update project documentation
+- chore: update dependencies
+- refactor: simplify career recommendation logic
+- test: add profile validation tests
