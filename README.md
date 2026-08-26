@@ -16,29 +16,34 @@ PathPilot aims to turn career development into a practical, personalised journey
 - Progress tracking
 - Internship and job-readiness guidance
 
-## Planned Technology Stack
+## Technology Stack
 
-Frontend-first — additional tools may be added as requirements evolve.
-
-- React with TypeScript
-- HTML5 and CSS3 (semantic, responsive, accessible UI)
-- REST APIs for application data and AI services
-- Git and GitHub for version control
+- React
+- TypeScript
+- Vite
+- HTML5
+- CSS3
+- REST APIs
+- AI APIs
+- Git and GitHub
 
 ## Responsible AI
 
 - AI-assisted tools may be used during development; all generated output is reviewed and understood before it is committed.
-- In-product recommendations are guidance to support learning decisions — not professional career, legal, or financial advice.
-- Users remain in control: recommendations should be explainable, and personal data will be handled thoughtfully as features are built.
+- In-product recommendations are guidance to support learning decisions and are not professional, legal, or financial advice.
+- Users remain in control of their information and recommendations.
+- Personal data will be handled thoughtfully as the application develops.
 
 ## Project Goals
 
-- Deliver a useful, accessible experience for students and early-career developers.
-- Demonstrate modern frontend engineering practices (component design, responsive UI, maintainable code).
-- Model responsible AI-assisted development — transparent limitations, human oversight, and user-centred design.
+- Deliver a useful and accessible experience for students and early-career developers.
+- Demonstrate modern frontend engineering practices.
+- Build a practical application around a real-world problem.
+- Apply responsible AI-assisted development.
+- Create a project that can be demonstrated as part of a professional portfolio.
 
 ## Status
 
-🚧 Early development — project setup and documentation only; no application code yet.
+🚧 Early development — React + TypeScript + Vite project scaffolded.
 
-For development conventions (Git, code quality, AI-assisted workflow), see [`.cursor/rules.mdc`](.cursor/rules.mdc).
+For development conventions, see [`.cursor/rules.mdc`](.cursor/rules.mdc).
