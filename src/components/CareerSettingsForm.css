@@ -1,0 +1,130 @@
+.career-settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+
+.field label,
+.field legend {
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.required-marker {
+  color: #b42318;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.field input[type='text'] {
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.field input[type='text']:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skill-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--social-bg);
+  cursor: pointer;
+}
+
+.skill-option:has(input:checked) {
+  border-color: var(--accent-border);
+}
+
+.skill-option:has(input:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skill-option input {
+  accent-color: var(--accent);
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 15px;
+}
+
+.save-button {
+  align-self: flex-start;
+  font: inherit;
+  font-weight: 500;
+  color: var(--text-h);
+  background: var(--accent-bg);
+  border: 2px solid var(--accent-border);
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.save-button:hover {
+  box-shadow: var(--shadow);
+}
+
+.save-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.save-confirmation {
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+@media (prefers-color-scheme: dark) {
+  .required-marker,
+  .field-error {
+    color: #f97066;
+  }
+}
+
+@media (max-width: 1024px) {
+  .save-button {
+    width: 100%;
+  }
+}
